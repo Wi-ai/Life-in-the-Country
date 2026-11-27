@@ -1,12 +1,11 @@
 # Life-in-the-Country
 This is a 2D game that players have to live in on a island and develop it into a country area. the player has to farm crops and build the area in to a town
-
-<img width="1154" height="646" alt="Screenshot 2026-11-10 6 59 37 PM" src="https://github.com/user-attachments/assets/28f85133-552d-44c7-818c-5d14a23871a9" />
-<img width="1155" height="646" alt="Screenshot 2026-11-13 8 00 51 PM" src="https://github.com/user-attachments/assets/3b3048b7-76c2-4c61-9574-62fbcf7c1cc8" />
-<img width="1160" height="644" alt="Screenshot 2026-11-15 2 36 49 AM" src="https://github.com/user-attachments/assets/d24f5210-e40b-4b5a-bd9c-ada104d154a0" />
-<img width="1920" height="1080" alt="Screenshot 2026-11-16 11 54 54 PM" src="https://github.com/user-attachments/assets/6c3b2f2c-c135-478f-8d0c-50c7b7a77f6f" />
 <img width="1914" height="857" alt="Screenshot 2026-10-27 4 40 14 PM" src="https://github.com/user-attachments/assets/81edec55-76d2-4c43-80ad-1838bc03d1e9" />
-
+## How this game was made 
+It was made with Godot engine in the 2D view. 
+For the assets to this game i will be using provide a link to the page 
+Link: (https://drive.google.com/drive/folders/1X60gaogXEW3fH1m03oSWkr0ThRhi9mjK)
+I learned to make this game from a YouTuber with the mage clear code
 
 ## how to play
 USe the 

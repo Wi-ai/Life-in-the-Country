@@ -31,3 +31,7 @@ Use also:
 
 ## link to game
 Link: https://itch.io/embed-upload/20010718?color=333333
+
+## AI Involvement
+This project was build using Godot and  had zero involvment with any AI
+
